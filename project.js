@@ -15,11 +15,11 @@ document.addEventListener("DOMContentLoaded", () => {
     document.querySelector("#repo-link").hidden = true;
     document.querySelector("#case-art").hidden = true;
     document.querySelectorAll(".case-block").forEach((block) => { block.hidden = true; });
-    pageTitle.textContent = "Project not found — Kennedy Mwangi";
+    pageTitle.textContent = "Project not found — Ken Ndiki";
     return;
   }
 
-  pageTitle.textContent = `${project.name} — Kennedy Mwangi`;
+  pageTitle.textContent = `${project.name} — Ken Ndiki`;
   document.querySelector('meta[name="description"]').content = project.description;
   setText("#project-type", project.type.toUpperCase());
   setText("#project-name", project.name);
